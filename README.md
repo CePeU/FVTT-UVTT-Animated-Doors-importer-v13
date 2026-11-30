@@ -7,7 +7,7 @@ Allows importing Universal VTT map files into FoundryVTT.
 
 Install this module manually by pasting this link in your Foundry module Manifest URL input field:
 
-https://github.com/CePeU/FVTT-UVTT-Animated-Doors-importer-v13/releases/download/1.0.0/module.json
+https://github.com/CePeU/FVTT-UVTT-Animated-Doors-importer-v13/releases/download/1.0.1/module.json
 
 <img width="898" height="49" alt="image" src="https://github.com/user-attachments/assets/8a31e9b2-4cb7-4840-ad9c-3dfbcbf69e6a" />
 
